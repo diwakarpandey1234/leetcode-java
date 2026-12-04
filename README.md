@@ -75,4 +75,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0018-4sum](https://github.com/diwakarpandey1234/leetcode-java/tree/master/0018-4sum) |
+| [3884-first-matching-character-from-both-ends](https://github.com/diwakarpandey1234/leetcode-java/tree/master/3884-first-matching-character-from-both-ends) |
+## String
+|  |
+| ------- |
+| [3884-first-matching-character-from-both-ends](https://github.com/diwakarpandey1234/leetcode-java/tree/master/3884-first-matching-character-from-both-ends) |
 <!---LeetCode Topics End-->
