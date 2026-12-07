@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/diwakarpandey1234/leetcode-java/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/diwakarpandey1234/leetcode-java/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0152-maximum-product-subarray](https://github.com/diwakarpandey1234/leetcode-java/tree/master/0152-maximum-product-subarray) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/diwakarpandey1234/leetcode-java/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Sorting
 |  |
 | ------- |
@@ -85,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/diwakarpandey1234/leetcode-java/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/diwakarpandey1234/leetcode-java/tree/master/3884-first-matching-character-from-both-ends) |
 ## Heap (Priority Queue)
 |  |
@@ -106,4 +108,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/diwakarpandey1234/leetcode-java/tree/master/2097-valid-arrangement-of-pairs) |
+## Greedy
+|  |
+| ------- |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/diwakarpandey1234/leetcode-java/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 <!---LeetCode Topics End-->
