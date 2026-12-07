@@ -112,4 +112,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/diwakarpandey1234/leetcode-java/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+## Database
+|  |
+| ------- |
+| [0182-duplicate-emails](https://github.com/diwakarpandey1234/leetcode-java/tree/master/0182-duplicate-emails) |
 <!---LeetCode Topics End-->
