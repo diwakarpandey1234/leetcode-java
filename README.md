@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0721-accounts-merge](https://github.com/diwakarpandey1234/leetcode-java/tree/master/0721-accounts-merge) |
 | [0785-is-graph-bipartite](https://github.com/diwakarpandey1234/leetcode-java/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/diwakarpandey1234/leetcode-java/tree/master/0787-cheapest-flights-within-k-stops) |
+| [0827-making-a-large-island](https://github.com/diwakarpandey1234/leetcode-java/tree/master/0827-making-a-large-island) |
 | [2097-valid-arrangement-of-pairs](https://github.com/diwakarpandey1234/leetcode-java/tree/master/2097-valid-arrangement-of-pairs) |
 ## Breadth-First Search
 |  |
@@ -14,11 +15,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0721-accounts-merge](https://github.com/diwakarpandey1234/leetcode-java/tree/master/0721-accounts-merge) |
 | [0785-is-graph-bipartite](https://github.com/diwakarpandey1234/leetcode-java/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/diwakarpandey1234/leetcode-java/tree/master/0787-cheapest-flights-within-k-stops) |
+| [0827-making-a-large-island](https://github.com/diwakarpandey1234/leetcode-java/tree/master/0827-making-a-large-island) |
 ## Union-Find
 |  |
 | ------- |
 | [0721-accounts-merge](https://github.com/diwakarpandey1234/leetcode-java/tree/master/0721-accounts-merge) |
 | [0785-is-graph-bipartite](https://github.com/diwakarpandey1234/leetcode-java/tree/master/0785-is-graph-bipartite) |
+| [0827-making-a-large-island](https://github.com/diwakarpandey1234/leetcode-java/tree/master/0827-making-a-large-island) |
 | [1584-min-cost-to-connect-all-points](https://github.com/diwakarpandey1234/leetcode-java/tree/master/1584-min-cost-to-connect-all-points) |
 ## Graph Theory
 |  |
@@ -47,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/diwakarpandey1234/leetcode-java/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/diwakarpandey1234/leetcode-java/tree/master/0217-contains-duplicate) |
 | [0721-accounts-merge](https://github.com/diwakarpandey1234/leetcode-java/tree/master/0721-accounts-merge) |
+| [0827-making-a-large-island](https://github.com/diwakarpandey1234/leetcode-java/tree/master/0827-making-a-large-island) |
 | [1584-min-cost-to-connect-all-points](https://github.com/diwakarpandey1234/leetcode-java/tree/master/1584-min-cost-to-connect-all-points) |
 | [2097-valid-arrangement-of-pairs](https://github.com/diwakarpandey1234/leetcode-java/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/diwakarpandey1234/leetcode-java/tree/master/2256-minimum-average-difference) |
@@ -162,4 +166,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1584-min-cost-to-connect-all-points](https://github.com/diwakarpandey1234/leetcode-java/tree/master/1584-min-cost-to-connect-all-points) |
+## Matrix
+|  |
+| ------- |
+| [0827-making-a-large-island](https://github.com/diwakarpandey1234/leetcode-java/tree/master/0827-making-a-large-island) |
 <!---LeetCode Topics End-->
