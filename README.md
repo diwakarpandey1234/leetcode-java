@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2097-valid-arrangement-of-pairs](https://github.com/diwakarpandey1234/leetcode-java/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/diwakarpandey1234/leetcode-java/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/diwakarpandey1234/leetcode-java/tree/master/2295-replace-elements-in-an-array) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/diwakarpandey1234/leetcode-java/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Binary Search
 |  |
 | ------- |
@@ -81,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/diwakarpandey1234/leetcode-java/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/diwakarpandey1234/leetcode-java/tree/master/0217-contains-duplicate) |
 | [0721-accounts-merge](https://github.com/diwakarpandey1234/leetcode-java/tree/master/0721-accounts-merge) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/diwakarpandey1234/leetcode-java/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -94,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/diwakarpandey1234/leetcode-java/tree/master/0002-add-two-numbers) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/diwakarpandey1234/leetcode-java/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Recursion
 |  |
 | ------- |
@@ -134,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/diwakarpandey1234/leetcode-java/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/diwakarpandey1234/leetcode-java/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Database
 |  |
 | ------- |
