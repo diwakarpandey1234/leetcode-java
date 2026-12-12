@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0785-is-graph-bipartite](https://github.com/diwakarpandey1234/leetcode-java/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/diwakarpandey1234/leetcode-java/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0827-making-a-large-island](https://github.com/diwakarpandey1234/leetcode-java/tree/master/0827-making-a-large-island) |
+| [0947-most-stones-removed-with-same-row-or-column](https://github.com/diwakarpandey1234/leetcode-java/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [2097-valid-arrangement-of-pairs](https://github.com/diwakarpandey1234/leetcode-java/tree/master/2097-valid-arrangement-of-pairs) |
 ## Breadth-First Search
 |  |
@@ -22,12 +23,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0721-accounts-merge](https://github.com/diwakarpandey1234/leetcode-java/tree/master/0721-accounts-merge) |
 | [0785-is-graph-bipartite](https://github.com/diwakarpandey1234/leetcode-java/tree/master/0785-is-graph-bipartite) |
 | [0827-making-a-large-island](https://github.com/diwakarpandey1234/leetcode-java/tree/master/0827-making-a-large-island) |
+| [0947-most-stones-removed-with-same-row-or-column](https://github.com/diwakarpandey1234/leetcode-java/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [1584-min-cost-to-connect-all-points](https://github.com/diwakarpandey1234/leetcode-java/tree/master/1584-min-cost-to-connect-all-points) |
 ## Graph Theory
 |  |
 | ------- |
 | [0785-is-graph-bipartite](https://github.com/diwakarpandey1234/leetcode-java/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/diwakarpandey1234/leetcode-java/tree/master/0787-cheapest-flights-within-k-stops) |
+| [0947-most-stones-removed-with-same-row-or-column](https://github.com/diwakarpandey1234/leetcode-java/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [1584-min-cost-to-connect-all-points](https://github.com/diwakarpandey1234/leetcode-java/tree/master/1584-min-cost-to-connect-all-points) |
 | [2097-valid-arrangement-of-pairs](https://github.com/diwakarpandey1234/leetcode-java/tree/master/2097-valid-arrangement-of-pairs) |
 ## Graph Coloring
@@ -38,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0785-is-graph-bipartite](https://github.com/diwakarpandey1234/leetcode-java/tree/master/0785-is-graph-bipartite) |
+| [0947-most-stones-removed-with-same-row-or-column](https://github.com/diwakarpandey1234/leetcode-java/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 ## Array
 |  |
 | ------- |
@@ -66,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/diwakarpandey1234/leetcode-java/tree/master/0001-two-sum) |
 | [0217-contains-duplicate](https://github.com/diwakarpandey1234/leetcode-java/tree/master/0217-contains-duplicate) |
 | [0721-accounts-merge](https://github.com/diwakarpandey1234/leetcode-java/tree/master/0721-accounts-merge) |
+| [0947-most-stones-removed-with-same-row-or-column](https://github.com/diwakarpandey1234/leetcode-java/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [2295-replace-elements-in-an-array](https://github.com/diwakarpandey1234/leetcode-java/tree/master/2295-replace-elements-in-an-array) |
 ## Dynamic Programming
 |  |
