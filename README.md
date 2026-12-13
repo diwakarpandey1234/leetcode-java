@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0787-cheapest-flights-within-k-stops](https://github.com/diwakarpandey1234/leetcode-java/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0827-making-a-large-island](https://github.com/diwakarpandey1234/leetcode-java/tree/master/0827-making-a-large-island) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/diwakarpandey1234/leetcode-java/tree/master/0947-most-stones-removed-with-same-row-or-column) |
+| [1192-critical-connections-in-a-network](https://github.com/diwakarpandey1234/leetcode-java/tree/master/1192-critical-connections-in-a-network) |
 | [2097-valid-arrangement-of-pairs](https://github.com/diwakarpandey1234/leetcode-java/tree/master/2097-valid-arrangement-of-pairs) |
 ## Breadth-First Search
 |  |
@@ -31,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0785-is-graph-bipartite](https://github.com/diwakarpandey1234/leetcode-java/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/diwakarpandey1234/leetcode-java/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/diwakarpandey1234/leetcode-java/tree/master/0947-most-stones-removed-with-same-row-or-column) |
+| [1192-critical-connections-in-a-network](https://github.com/diwakarpandey1234/leetcode-java/tree/master/1192-critical-connections-in-a-network) |
 | [1584-min-cost-to-connect-all-points](https://github.com/diwakarpandey1234/leetcode-java/tree/master/1584-min-cost-to-connect-all-points) |
 | [2097-valid-arrangement-of-pairs](https://github.com/diwakarpandey1234/leetcode-java/tree/master/2097-valid-arrangement-of-pairs) |
 ## Graph Coloring
@@ -179,4 +181,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0827-making-a-large-island](https://github.com/diwakarpandey1234/leetcode-java/tree/master/0827-making-a-large-island) |
+## Biconnected Component
+|  |
+| ------- |
+| [1192-critical-connections-in-a-network](https://github.com/diwakarpandey1234/leetcode-java/tree/master/1192-critical-connections-in-a-network) |
+## Bridge (Graph)
+|  |
+| ------- |
+| [1192-critical-connections-in-a-network](https://github.com/diwakarpandey1234/leetcode-java/tree/master/1192-critical-connections-in-a-network) |
 <!---LeetCode Topics End-->
