@@ -117,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0721-accounts-merge](https://github.com/diwakarpandey1234/leetcode-java/tree/master/0721-accounts-merge) |
+| [1844-replace-all-digits-with-characters](https://github.com/diwakarpandey1234/leetcode-java/tree/master/1844-replace-all-digits-with-characters) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/diwakarpandey1234/leetcode-java/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/diwakarpandey1234/leetcode-java/tree/master/3884-first-matching-character-from-both-ends) |
 ## Heap (Priority Queue)
