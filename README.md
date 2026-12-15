@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0827-making-a-large-island](https://github.com/diwakarpandey1234/leetcode-java/tree/master/0827-making-a-large-island) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/diwakarpandey1234/leetcode-java/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [1192-critical-connections-in-a-network](https://github.com/diwakarpandey1234/leetcode-java/tree/master/1192-critical-connections-in-a-network) |
+| [1992-find-all-groups-of-farmland](https://github.com/diwakarpandey1234/leetcode-java/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/diwakarpandey1234/leetcode-java/tree/master/2097-valid-arrangement-of-pairs) |
 ## Breadth-First Search
 |  |
@@ -18,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0785-is-graph-bipartite](https://github.com/diwakarpandey1234/leetcode-java/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/diwakarpandey1234/leetcode-java/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0827-making-a-large-island](https://github.com/diwakarpandey1234/leetcode-java/tree/master/0827-making-a-large-island) |
+| [1992-find-all-groups-of-farmland](https://github.com/diwakarpandey1234/leetcode-java/tree/master/1992-find-all-groups-of-farmland) |
 ## Union-Find
 |  |
 | ------- |
@@ -58,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0721-accounts-merge](https://github.com/diwakarpandey1234/leetcode-java/tree/master/0721-accounts-merge) |
 | [0827-making-a-large-island](https://github.com/diwakarpandey1234/leetcode-java/tree/master/0827-making-a-large-island) |
 | [1584-min-cost-to-connect-all-points](https://github.com/diwakarpandey1234/leetcode-java/tree/master/1584-min-cost-to-connect-all-points) |
+| [1992-find-all-groups-of-farmland](https://github.com/diwakarpandey1234/leetcode-java/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/diwakarpandey1234/leetcode-java/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/diwakarpandey1234/leetcode-java/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/diwakarpandey1234/leetcode-java/tree/master/2295-replace-elements-in-an-array) |
@@ -182,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0827-making-a-large-island](https://github.com/diwakarpandey1234/leetcode-java/tree/master/0827-making-a-large-island) |
+| [1992-find-all-groups-of-farmland](https://github.com/diwakarpandey1234/leetcode-java/tree/master/1992-find-all-groups-of-farmland) |
 ## Biconnected Component
 |  |
 | ------- |
