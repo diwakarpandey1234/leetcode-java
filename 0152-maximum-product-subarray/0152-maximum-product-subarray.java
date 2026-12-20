@@ -1,5 +1,6 @@
 class Solution {
     public int maxProduct(int[] nums) {
+
         int res=Integer.MIN_VALUE;
         int prefix=1;
         int suffix=1;
@@ -10,6 +11,8 @@ class Solution {
             suffix*=nums[nums.length-1-i];
             res=Math.max(res,Math.max(prefix,suffix));
         }
+
         return res;
+        
     }
 }
