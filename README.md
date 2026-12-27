@@ -113,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/diwakarpandey1234/leetcode-java/tree/master/0002-add-two-numbers) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/diwakarpandey1234/leetcode-java/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3894-traffic-signal-color](https://github.com/diwakarpandey1234/leetcode-java/tree/master/3894-traffic-signal-color) |
 ## Recursion
 |  |
 | ------- |
@@ -130,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1844-replace-all-digits-with-characters](https://github.com/diwakarpandey1234/leetcode-java/tree/master/1844-replace-all-digits-with-characters) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/diwakarpandey1234/leetcode-java/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/diwakarpandey1234/leetcode-java/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/diwakarpandey1234/leetcode-java/tree/master/3894-traffic-signal-color) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -173,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2295-replace-elements-in-an-array](https://github.com/diwakarpandey1234/leetcode-java/tree/master/2295-replace-elements-in-an-array) |
+| [3894-traffic-signal-color](https://github.com/diwakarpandey1234/leetcode-java/tree/master/3894-traffic-signal-color) |
 ## Minimum Spanning Tree
 |  |
 | ------- |
